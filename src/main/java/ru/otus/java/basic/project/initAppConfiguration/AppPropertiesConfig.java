@@ -44,7 +44,7 @@ public class AppPropertiesConfig {
     }
 
     private static void initDefaultSecrets() {
-        DEFAULT_SECRETS.put("db.url", "jdbc:postgresql://localhost:5432/http_chat");
+        DEFAULT_SECRETS.put("db.url", "jdbc:postgresql://db:5432/http_chat"); // для локального тестирования: jdbc:postgresql://localhost:5432/http_chat
         DEFAULT_SECRETS.put("db.username", "postgres");
         DEFAULT_SECRETS.put("db.password", "admin");
         DEFAULT_SECRETS.put("chat.firstadmin.username", "Admin");
